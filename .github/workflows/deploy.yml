@@ -38,7 +38,11 @@ jobs:
     runs-on: ubuntu-latest
     needs: test-and-build
     steps:
+      - name: Configure Pages
+        id: config
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/configure-pages@v5
-      - run: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v4
