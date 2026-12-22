@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSSE Cloud CI/CD Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1.25rem; margin-top: 1rem; }
+    code { background: #f4f4f5; padding: 0.15rem 0.35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Cloud Computing CI/CD Project</h1>
+  <p>Deployed automatically via <strong>GitHub Actions</strong> to <strong>GitHub Pages</strong>.</p>
+  <div class="card">
+    <p><strong>Status:</strong> <span id="status">Checking...</span></p>
+    <p><strong>Host:</strong> <code id="host"></code></p>
+    <p><strong>Loaded At (UTC):</strong> <code id="time"></code></p>
+  </div>
+  <script>
+    document.getElementById("host").textContent = window.location.hostname || "localhost";
+    document.getElementById("time").textContent = new Date().toISOString();
+    document.getElementById("status").textContent = "Healthy";
+  </script>
+</body>
+</html>
