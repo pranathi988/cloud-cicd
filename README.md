@@ -1,4 +1,4 @@
-# CSSE Cloud CI/CD Demo
+#  Cloud CI/CD Demo
 
 Static cloud hosting with automated CI/CD validation and deployment.
 
